@@ -2,7 +2,7 @@
 
 ### Created By: The Matter Forge
 ### Status: Completed
-#### **Date:** 12/2022
+#### PROJECT PERIOD: 01/2022 - 06/2022
 
 <img src="photos/showcase.jpg" width="50%" />
 
